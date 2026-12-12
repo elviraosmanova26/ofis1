@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://argentumjuris.example/sitemap.xml
